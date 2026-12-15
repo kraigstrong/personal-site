@@ -58,14 +58,34 @@ export const projects: Project[] = [
   {
     id: "double-putt",
     name: "Double Putt",
-    status: "beta",
+    status: "live",
     platform: "iOS",
     tagline: "One swing. Two greens.",
     description:
       "A mini golf puzzle game where every swing plays two greens at once. Aim once, choose whether the second ball copies the shot or mirrors it, and find the one putt that sinks both. Nine courses, 81 holes.",
     details: [],
     stack: [],
-    links: [{ label: "doubleputt.app", href: "https://doubleputt.app" }],
+    links: [
+      { label: "App Store", href: "https://apps.apple.com/app/double-putt-mini-golf/id6823401929" },
+      { label: "doubleputt.app", href: "https://doubleputt.app" },
+    ],
+    studioLine: "play",
+    featured: true,
+  },
+  {
+    id: "ghost-thread",
+    name: "Ghost Thread",
+    status: "live",
+    platform: "iOS",
+    tagline: "Race your ghost. Thread the line.",
+    description:
+      "A one-touch racing game: hold to steer up, let go to steer down, and find the straightest line through every corner. Race your own ghost or a Game Center friend's across six circuits, each with its own leaderboard.",
+    details: [],
+    stack: [],
+    links: [
+      { label: "App Store", href: "https://apps.apple.com/app/ghost-thread/id6822499299" },
+      { label: "Game page", href: "https://brightbench.app/ghost-thread" },
+    ],
     studioLine: "play",
     featured: true,
   },

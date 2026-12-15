@@ -23,6 +23,17 @@ const MEDIA: Record<string, ReactNode> = {
   ),
   "bigger-fish": <WorldSwitcher />,
   "double-putt": <DoublePuttCourses />,
+  "ghost-thread": (
+    <div className="bg-[#4a8040]">
+      <LoopVideo
+        src="/projects/ghost-thread/preview.mp4"
+        poster="/projects/ghost-thread/preview-poster.jpg"
+        label="Ghost Thread: your car racing into a hairpin on Swirl, your blue ghost and the gold rival ghost just ahead"
+        width={960}
+        height={442}
+      />
+    </div>
+  ),
 };
 
 export function Projects() {
