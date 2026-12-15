@@ -21,6 +21,8 @@ export function ProjectIcon({ id, name, size = 48 }: { id: string; name: string;
       );
     case "double-putt":
       return <Image src="/projects/double-putt/icon.png" alt="" width={size} height={size} className={box} />;
+    case "ghost-thread":
+      return <Image src="/projects/ghost-thread/icon.png" alt="" width={size} height={size} className={box} />;
     case "keepsake":
       return (
         <span className={`${box} flex items-center justify-center bg-[#211F1B]`} style={style} aria-hidden="true">
